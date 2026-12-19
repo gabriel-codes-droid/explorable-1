@@ -1,5 +1,9 @@
 # Three Rules Make a Flock
 
+**Play it:** https://gabriel-codes-droid.github.io/explorable-1/
+
+![Three Rules Make a Flock](public/thumbnail.png)
+
 An explorable explanation of Boids (Reynolds, 1986). It takes about 5–10 minutes: play first, then a few
 paragraphs of explanation, then challenges and a sandbox.
 
